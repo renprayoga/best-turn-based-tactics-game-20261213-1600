@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Tactics — hold the drowned causeway</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #0a141d; overflow: hidden; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif; color: #f3e9d2;
+    background: radial-gradient(1200px 700px at 50% 30%, #17303f 0%, #0a141d 70%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  #wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas { width: 100%; height: 100%; display: block; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="cv" width="1280" height="720"></canvas></div>
+<script src="tactics.js"></script>
+</body>
+</html>
